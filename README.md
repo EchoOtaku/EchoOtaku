@@ -32,17 +32,22 @@ I'm **Echo**, a curious developer exploring AI-powered tools, automation, and th
 
 ## Featured project
 
-<div align="center">
-  <a href="https://github.com/EchoOtaku/MyAI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=EchoOtaku&repo=MyAI&hide_border=true&title_color=4F8CC9&text_color=667085&icon_color=7CB7E6&bg_color=00000000" alt="MyAI repository card" />
-  </a>
-</div>
+<table>
+  <tr>
+    <td width="100%">
+      <h3><a href="https://github.com/EchoOtaku/MyAI">🤖 MyAI Harness</a></h3>
+      <p>A workflow harness for AI, agents, and multi-model collaboration—designed to make automated work more structured, reviewable, and reproducible.</p>
+      <p><code>PowerShell</code> · <code>Agent Workflow</code> · <code>Multi-model Collaboration</code></p>
+      <a href="https://github.com/EchoOtaku/MyAI"><strong>Explore the repository →</strong></a>
+    </td>
+  </tr>
+</table>
 
-## A little progress every day
+## Building in public
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EchoOtaku&show_icons=true&hide_border=true&hide_title=true&rank_icon=github&text_color=667085&icon_color=7CB7E6&bg_color=00000000" height="150" alt="EchoOtaku's GitHub statistics" />
-</div>
+> Small steps, reviewed changes, and reproducible workflows—progress over perfection.
+
+My latest work and contribution activity are available directly below this profile README.
 
 ---
 
