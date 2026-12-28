@@ -1,26 +1,31 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coast-night.jpg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/coast-day.jpg">
-  <img src="./assets/coast-day.jpg" width="100%" alt="An orange cat watches a green train round a bend by the sea.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header.svg">
+  <img src="./assets/header.svg" width="100%" alt="EchoOtaku · Software Developer">
 </picture>
 
-## Hi, I’m Echo.
+I build local-first apps for desktop and mobile. I also write Java mods for Minecraft.
 
-I build tools to save myself a few steps. In Minecraft, I mean that literally.
+## Selected projects
 
-### [EchoSubs](https://github.com/EchoOtaku/EchoSubs) · 订阅簿
+### <img src="./assets/ledger.svg" width="24" height="24" align="absmiddle" alt=""> [EchoSubs](https://github.com/EchoOtaku/EchoSubs)
 
-A local-first subscription tracker for Windows and Android. See what renews next and how much you’ve paid for domains, servers, and streaming services.
+A subscription manager for Windows and Android. It separates projected costs from actual payments and lets you sync your ledger over a local network or through encrypted WebDAV storage.
 
-### [AE2 Upload Sidebar](https://github.com/EchoOtaku/AE2UploadSidebar) · 上传侧栏
+`Dart` `Flutter` `SQLite` &nbsp; [Preview builds](https://github.com/EchoOtaku/EchoSubs/releases)
 
-Send encoded patterns to the right provider without walking across your Minecraft factory. Search by name, nickname, or pinyin right from the AE2 terminal.
+### <img src="./assets/pattern.svg" width="24" height="24" align="absmiddle" alt=""> [AE2 Upload Sidebar](https://github.com/EchoOtaku/AE2UploadSidebar)
+
+A Minecraft mod for Applied Energistics 2. Players can find pattern providers by name, custom label, or pinyin and send encoded patterns directly from the terminal.
+
+`Java 21` `NeoForge` &nbsp; [Beta builds](https://github.com/EchoOtaku/AE2UploadSidebar/releases)
+
+## Open source contributions
+
+- **[Yokyora](https://github.com/yokyora/helloworld/pull/10)** · Added Live2D model switching and per-model speech bubble positioning.
+- **[Myriad](https://github.com/Myriad-You/Myriad/pull/561)** · Updated the Rust backend to load public QQ Music playlists without a login.
+- **[Myriad Tapp Store](https://github.com/Myriad-You/tapp-store/pull/116)** · Built Footprint Earth, an interactive globe that maps visits by region and hides low counts for privacy.
 
 ---
 
-<p align="center">
-  <em>人生不必光芒万丈，向前走，本身就是答案。</em>
-</p>
-<p align="center">
-  <a href="https://echootaku.cn/">echootaku.cn</a> &nbsp;·&nbsp; <a href="mailto:echo_o2026@163.com">Email</a>
-</p>
+[echootaku.cn](https://echootaku.cn/) &nbsp;·&nbsp; [echo_o2026@163.com](mailto:echo_o2026@163.com)
