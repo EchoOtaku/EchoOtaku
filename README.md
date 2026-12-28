@@ -1,58 +1,26 @@
-<div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Echo Otaku — Learning, building, moving forward" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coast-night.jpg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coast-day.jpg">
+  <img src="./assets/coast-day.jpg" width="100%" alt="An orange cat watches a green train round a bend by the sea.">
+</picture>
 
-  <br />
+## Hi, I’m Echo.
 
-  <em>No dazzling youth, no profound expertise, no enviable life—<br />just moving forward, one step at a time.</em>
+I build tools to save myself a few steps. In Minecraft, I mean that literally.
 
-  <br /><br />
+### [EchoSubs](https://github.com/EchoOtaku/EchoSubs) · 订阅簿
 
-  <a href="mailto:echo_o2026@163.com"><img src="https://img.shields.io/badge/Email-7CB7E6?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=EchoOtaku&style=flat-square&color=7CB7E6&label=PROFILE+VIEWS" alt="Profile views" />
-</div>
+A local-first subscription tracker for Windows and Android. See what renews next and how much you’ve paid for domains, servers, and streaming services.
 
-## Hello there 👋
+### [AE2 Upload Sidebar](https://github.com/EchoOtaku/AE2UploadSidebar) · 上传侧栏
 
-I'm **Echo**, a curious developer exploring AI-powered tools, automation, and the small ideas that make everyday computing a little better.
-
-- 🔭 Currently building and improving **[MyAI](https://github.com/EchoOtaku/MyAI)**
-- 🌱 Learning through experiments, side projects, and open source
-- 🧭 Interested in AI, automation, desktop tools, and delightful software
-- ✨ Believing that steady progress matters more than a perfect beginning
-
-## Tools & technologies
-
-<p>
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-</p>
-
-## Featured project
-
-<table>
-  <tr>
-    <td width="100%">
-      <h3><a href="https://github.com/EchoOtaku/MyAI">🤖 MyAI Harness</a></h3>
-      <p>A workflow harness for AI, agents, and multi-model collaboration—designed to make automated work more structured, reviewable, and reproducible.</p>
-      <p><code>PowerShell</code> · <code>Agent Workflow</code> · <code>Multi-model Collaboration</code></p>
-      <a href="https://github.com/EchoOtaku/MyAI"><strong>Explore the repository →</strong></a>
-    </td>
-  </tr>
-</table>
-
-## Building in public
-
-> Small steps, reviewed changes, and reproducible workflows—progress over perfection.
-
-My latest work and contribution activity are available directly below this profile README.
+Send encoded patterns to the right provider without walking across your Minecraft factory. Search by name, nickname, or pinyin right from the AE2 terminal.
 
 ---
 
-<div align="center">
-  <sub>人生不必光芒万丈，向前走，本身就是答案。</sub>
-  <br />
-  <sub>Life does not have to shine brightly—sometimes, moving forward is the answer.</sub>
-</div>
+<p align="center">
+  <em>人生不必光芒万丈，向前走，本身就是答案。</em>
+</p>
+<p align="center">
+  <a href="https://echootaku.cn/">echootaku.cn</a> &nbsp;·&nbsp; <a href="mailto:echo_o2026@163.com">Email</a>
+</p>
